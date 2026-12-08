@@ -19,15 +19,10 @@ Clean Material 3 flat UI, zero trackers, supports both **Non-Root (Accessibility
 
 ## Screenshots
 
-![Overlay](screenshots/overlay.webp)
-
-### App Screenshots
-
 <p align="center">
-  <img src="screenshots/home.webp" width="24%">
-  <img src="screenshots/swipe.webp" width="24%">
-  <img src="screenshots/general.webp" width="24%">
-  <img src="screenshots/settings.webp" width="24%">
+  <img src="screenshots/overlay.webp" width="32%">
+  <img src="screenshots/home.webp" width="32%">
+  <img src="screenshots/settings.webp" width="32%">
 </p>
 
 ---
